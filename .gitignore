@@ -1,0 +1,6 @@
+.env
+*.exe
+*.test
+/api
+/tmp
+vendor/

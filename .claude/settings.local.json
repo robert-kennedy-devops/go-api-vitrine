@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(attrib +R \"C:\\\\Users\\\\rober\\\\AppData\\\\Roaming\\\\Code\\\\User\\\\globalStorage\\\\github.copilot-chat\\\\ask-agent\\\\Ask.agent.md\")",
+      "Bash(attrib +R \"C:\\\\Users\\\\rober\\\\AppData\\\\Roaming\\\\Code\\\\User\\\\globalStorage\\\\github.copilot-chat\\\\explore-agent\\\\Explore.agent.md\")",
+      "Bash(attrib +R \"C:\\\\Users\\\\rober\\\\AppData\\\\Roaming\\\\Code\\\\User\\\\globalStorage\\\\github.copilot-chat\\\\plan-agent\\\\Plan.agent.md\")",
+      "Bash(attrib \"C:\\\\Users\\\\rober\\\\AppData\\\\Roaming\\\\Code\\\\User\\\\globalStorage\\\\github.copilot-chat\\\\explore-agent\\\\Explore.agent.md\")",
+      "Bash(attrib -R \"C:\\\\Users\\\\rober\\\\AppData\\\\Roaming\\\\Code\\\\User\\\\globalStorage\\\\github.copilot-chat\\\\explore-agent\\\\Explore.agent.md\")",
+      "Bash(attrib -R \"C:\\\\Users\\\\rober\\\\AppData\\\\Roaming\\\\Code\\\\User\\\\globalStorage\\\\github.copilot-chat\\\\plan-agent\\\\Plan.agent.md\")"
+    ]
+  }
+}
