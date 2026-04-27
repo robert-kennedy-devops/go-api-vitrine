@@ -3,6 +3,7 @@ module github.com/robert-kennedy-devops/go-api-vitrine
 go 1.25.0
 
 require (
+	github.com/golang-jwt/jwt/v5 v5.2.1
 	github.com/labstack/echo/v4 v4.15.1
 	github.com/lib/pq v1.12.0
 )

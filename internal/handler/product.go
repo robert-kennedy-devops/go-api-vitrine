@@ -7,6 +7,7 @@ import (
 
 	"github.com/labstack/echo/v4"
 
+	"github.com/robert-kennedy-devops/go-api-vitrine/internal/middleware"
 	"github.com/robert-kennedy-devops/go-api-vitrine/internal/model"
 	"github.com/robert-kennedy-devops/go-api-vitrine/internal/repository"
 	"github.com/robert-kennedy-devops/go-api-vitrine/internal/service"
@@ -24,11 +25,15 @@ func NewProductHandler(svc *service.ProductService) *ProductHandler {
 
 // RegisterRoutes registra as rotas no grupo fornecido.
 func (h *ProductHandler) RegisterRoutes(g *echo.Group) {
+	// Public routes (read-only)
 	g.GET("", h.List)
-	g.POST("", h.Create)
 	g.GET("/:id", h.GetByID)
-	g.PATCH("/:id", h.Update)
-	g.DELETE("/:id", h.Delete)
+
+	// Protected routes (require authentication)
+	auth := middleware.RequireAuth()
+	g.POST("", h.Create, auth)
+	g.PATCH("/:id", h.Update, auth)
+	g.DELETE("/:id", h.Delete, auth)
 }
 
 // List godoc
